@@ -1,0 +1,21 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+#root {
+  height: 100%;
+}
+
+body, #root {
+  width: 100%;
+  overflow: hidden;
+  background: #dadada;
+}
+
+.fullscreen-canvas {
+  width: 100vw;
+  height: 100vh;
+  display: block;
+}
